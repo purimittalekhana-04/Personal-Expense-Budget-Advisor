@@ -1,7 +1,7 @@
-streamlit
+streamlit==1.68.0
 pandas
 numpy
 plotly
-matplotlib
+matplotlib>=3.9
 seaborn
 scikit-learn
