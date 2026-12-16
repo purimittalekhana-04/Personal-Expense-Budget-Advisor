@@ -1,35 +1,55 @@
-# Personal Expense Budget Advisor
+# 💰 Personal Expense Budget Advisor
 
 ## 📌 Project Overview
-Personal Expense Budget Advisor is a Python-based financial management application developed using Streamlit. It helps users track their daily expenses, manage monthly budgets, analyze spending patterns, and receive smart financial insights.
+Personal Expense Budget Advisor is a Python-based application developed using Streamlit to help users manage their personal expenses, monitor monthly budgets, and understand their spending habits through interactive visualizations.
 
-## 🎯 Aim
-To develop a smart expense management system that helps users monitor their spending habits, manage budgets, and make better financial decisions.
+## 🎯 Project Aim
+To develop an interactive expense management system that helps users track expenses, analyze spending patterns, manage monthly budgets, and make better financial decisions.
 
-## ✨ Features
-- Monthly budget management
-- Expense tracking
-- Category-wise expense analysis
-- Monthly spending comparison
-- Spending trend analysis
-- Budget utilization monitoring
-- Smart financial insights
-- Expense data visualization
+## 🚀 Key Features
+- Add and manage daily expenses.
+- Track monthly budgets.
+- View total expenses and remaining balance.
+- Analyze category-wise spending.
+- Compare monthly expenses.
+- Predict future expenses.
+- Upload expense data using CSV files.
+- Store expense records using SQLite.
+- Interactive dashboard with charts and visualizations.
 
 ## 🛠️ Technologies Used
 - Python
 - Streamlit
 - Pandas
+- NumPy
+- Plotly
 - SQLite
-- CSV
+- Scikit-learn
 
-## 🚀 How to Run
+## 📊 Dashboard Screenshots
 
-1. Clone this repository.
-2. Install the required libraries:
-   `pip install -r requirements.txt`
-3. Run the application:
-   `streamlit run app.py`
+Screenshots of the application are available in the `Screenshots` folder.
 
-## 👩‍💻 Project Type
-Personal Finance Management Application
+## ⚙️ Installation and Execution
+
+1. Clone the repository:
+
+   git clone YOUR_GITHUB_REPOSITORY_LINK
+
+2. Navigate to the project folder:
+
+   cd Personal-Expense-Budget-Advisor
+
+3. Install dependencies:
+
+   pip install -r requirements.txt
+
+4. Run the application:
+
+   streamlit run app.py
+
+## 🎓 Project Domain
+Personal Finance Management
+
+## 👩‍💻 Developed Using
+Python and Streamlit.
