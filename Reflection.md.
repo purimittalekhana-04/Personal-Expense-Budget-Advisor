@@ -1,0 +1,19 @@
+# Project Reflection – Personal Expense Budget Advisor
+
+## 1. What I Learned
+Through this project, I learned how to develop a web application using Python and Streamlit. I also gained experience with Pandas, SQLite, data visualization, and basic machine learning.
+
+## 2. Challenges Faced
+I faced challenges while handling CSV files, validating expense data, storing records, and displaying monthly expense predictions.
+
+## 3. How I Improved
+I improved the application by adding expense analysis, CSV validation, expense history, savings goals, and monthly expense prediction.
+
+## 4. Use of AI Assistance
+AI assistance helped me understand coding concepts, organize development tasks, and learn how to troubleshoot programming issues.
+
+## 5. Future Improvements
+In the future, I would like to improve prediction accuracy, add more personalized budgeting recommendations, and enhance the user experience.
+
+## 6. Conclusion
+This project helped me improve my Python programming skills and understand how technology can support personal financial management.
