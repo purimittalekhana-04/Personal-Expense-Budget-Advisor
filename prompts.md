@@ -2,18 +2,14 @@
 
 This document contains five AI prompt templates designed for the Personal Expense Budget Advisor project.
 
-Each prompt includes an original version and an improved version to demonstrate prompt engineering.
-
----
+Each prompt includes an original version, an improved version, test input, expected output, and testing status.
 
 ## 1. Expense Categorisation
 
 ### Before (Original Prompt)
-
 Categorise this expense.
 
 ### After (Improved Prompt)
-
 You are an expense categorisation assistant.
 
 Your task is to identify the correct category for each expense.
@@ -39,16 +35,20 @@ Expense description: "Bought lunch at a restaurant"
 ### Expected Output
 Food
 
+### Actual Output
+Food
+
+### Testing Result
+Pass – The output matches the expected category.
+
 ---
 
 ## 2. Monthly Expense Analysis
 
 ### Before (Original Prompt)
-
 Analyse my expenses.
 
 ### After (Improved Prompt)
-
 You are a personal finance analysis assistant.
 
 Analyse the provided monthly expense data.
@@ -74,22 +74,26 @@ Expenses:
 ### Expected Output
 - Total expenses: ₹4,000
 - Highest spending category: Food
+- Lowest spending category: Travel
 - Remaining budget: ₹11,000
+
+### Actual Output
+Pending testing.
+
+### Testing Result
+Pending.
 
 ---
 
 ## 3. Spending Pattern Analysis
 
 ### Before (Original Prompt)
-
 Tell me about my spending habits.
 
 ### After (Improved Prompt)
-
 You are a spending pattern analysis assistant.
 
 Analyse the user's expense records and:
-
 1. Identify frequently used expense categories.
 2. Find the category with the highest spending.
 3. Identify unusual or high expenses when sufficient data is available.
@@ -107,16 +111,20 @@ Use only the available expense records. Do not make unsupported assumptions.
 ### Expected Output
 Shopping is the highest spending category. Food has the highest number of transactions.
 
+### Actual Output
+Pending testing.
+
+### Testing Result
+Pending.
+
 ---
 
 ## 4. Budget and Saving Recommendations
 
 ### Before (Original Prompt)
-
 How can I save money?
 
 ### After (Improved Prompt)
-
 You are a personal budget advisor.
 
 Based on the user's monthly budget and expense records:
@@ -126,8 +134,7 @@ Based on the user's monthly budget and expense records:
 3. Suggest practical ways to save money.
 4. Provide realistic recommendations based on the available data.
 5. Avoid suggesting reductions to essential expenses without sufficient information.
-
-Present the recommendations in simple bullet points.
+6. Present the recommendations in simple bullet points.
 
 ### Test Input
 Monthly budget: ₹10,000
@@ -142,16 +149,20 @@ Remaining budget: ₹4,000.
 
 Recommendation: Review shopping expenses and set a monthly shopping limit.
 
+### Actual Output
+Pending testing.
+
+### Testing Result
+Pending.
+
 ---
 
 ## 5. Future Expense Prediction
 
 ### Before (Original Prompt)
-
 Predict my future expenses.
 
 ### After (Improved Prompt)
-
 You are an expense forecasting assistant.
 
 Analyse the historical monthly expense data provided by the user.
@@ -162,8 +173,7 @@ Your tasks:
 3. Estimate future expenses using the available historical data.
 4. Explain the prediction in simple language.
 5. Clearly mention that predictions are estimates and may differ from actual expenses.
-
-Do not invent historical records or claim certainty.
+6. Do not invent historical records or claim certainty.
 
 ### Test Input
 Monthly expenses:
@@ -176,22 +186,28 @@ The expenses show an increasing trend. A simple trend-based estimate for April i
 
 This is an illustrative estimate, not a verified model prediction.
 
+### Actual Output
+Pending testing.
+
+### Testing Result
+Pending.
+
 ---
 
 ## Prompt Testing and Evaluation
 
-The prompts above demonstrate how clear instructions and structured requirements can improve AI responses.
-
 | Prompt | Before | After | Testing Status |
 |---|---|---|---|
-| Expense Categorisation | Basic instruction | Structured categories and rules | Pending |
+| Expense Categorisation | Basic instruction | Structured categories and rules | Pass |
 | Monthly Expense Analysis | General instruction | Specific calculations | Pending |
 | Spending Pattern Analysis | General question | Structured analysis | Pending |
 | Budget Recommendations | General question | Data-based recommendations | Pending |
 | Future Expense Prediction | General question | Historical trend-based instructions | Pending |
 
-Actual AI responses and measured scores should be recorded after testing each prompt with the application.
+**Note:** Only the Expense Categorisation prompt has been tested so far. The remaining prompts require actual testing before their results can be recorded.
 
 ## Conclusion
 
-These five prompt templates demonstrate prompt engineering techniques for expense categorisation, monthly analysis, spending pattern identification, budget recommendations, and expense forecasting.
+These five prompt templates demonstrate prompt engineering techniques for expense categorisation, monthly expense analysis, spending pattern identification, budget recommendations, and future expense prediction.
+
+They show how clear instructions, structured requirements, and relevant test inputs can improve the quality and usefulness of AI-generated responses.
